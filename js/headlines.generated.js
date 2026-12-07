@@ -18,6 +18,23 @@ window.SITE_HEADLINES = [
     "caveat": ""
   },
   {
+    "id": "india-nuclear-watch",
+    "name": "India Nuclear Watch",
+    "question": "Where does Indian nuclear power stand today, and what will the next one to three years bring?",
+    "edition": "2026-12-01",
+    "figures": [
+      {
+        "value": "10",
+        "label": "reactors under construction, adding 8,000 MWe"
+      },
+      {
+        "value": "8",
+        "label": "more approved, with no concrete poured yet"
+      }
+    ],
+    "caveat": ""
+  },
+  {
     "id": "india-green-hydrogen-watch",
     "name": "India Green Hydrogen Watch",
     "question": "Is India’s green-hydrogen push turning awards into working plants?",
