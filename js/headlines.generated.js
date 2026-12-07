@@ -21,7 +21,7 @@ window.SITE_HEADLINES = [
     "id": "india-green-hydrogen-watch",
     "name": "India Green Hydrogen Watch",
     "question": "Is India’s green-hydrogen push turning awards into working plants?",
-    "edition": "2026-11-01",
+    "edition": "2026-12-01",
     "figures": [
       {
         "value": "862,000",

@@ -12,7 +12,7 @@
   const plantGroups = [
     { id: "operating-plants", title: "Hydrogen plants operating", note: "Commissioning or production stated by the owner. Only JSW Vijayanagar was built under a SIGHT production award.", rows: M.assets.filter((a) => a.stage === "Operating" && !isFactory(a)) },
     { id: "operating-factories", title: "Electrolyser factories operating", note: "Factory lines with a commissioning record. Ohmium’s 2024 factory launch is listed under Awards, with its award, because no SIGHT commissioning record ties it to the award.", rows: M.assets.filter((a) => a.stage === "Operating" && isFactory(a)) },
-    { id: "under-way", title: "Under way or planned", note: "A foundation stone or a supplier’s announcement. Neither is a plant that produces hydrogen.", rows: M.assets.filter((a) => a.stage !== "Operating") },
+    { id: "under-way", title: "Under way or planned", note: "A foundation stone, a company’s report of construction or a supplier’s announcement. None is yet a plant that produces hydrogen.", rows: M.assets.filter((a) => a.stage !== "Operating") },
   ];
   const kind = (m) => /purchase|supply|offtake/i.test(m.instrument) ? "agreements"
     : /order/i.test(m.instrument) ? "orders"

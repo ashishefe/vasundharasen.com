@@ -35,7 +35,7 @@
 
   // ---- tabs ---------------------------------------------------------------------
   qs("#num-month").textContent = inWindow.length;
-  qs("#count-month").textContent = `new changes since ${short(since)}; ${editionEvents.length - inWindow.length} earlier items added`;
+  qs("#count-month").textContent = `new changes since ${short(since)}; ${editionEvents.length - inWindow.length} earlier ${editionEvents.length - inWindow.length === 1 ? "item" : "items"} added`;
   qs("#num-stand").textContent = num(stage(mode1, "operating").value);
   qs("#count-stand").textContent = `t/yr of hydrogen operating, of ${num(stage(mode1, "awarded").value)} awarded`;
   qs("#num-next").textContent = upcoming.length ? (upcoming[0].shown || short(upcoming[0].date)) : "—";

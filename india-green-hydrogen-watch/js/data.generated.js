@@ -9,14 +9,14 @@ window.GREEN_HYDROGEN_WATCH = {
     "methodNote": "Awards, signed buyers, construction and operating plants are counted separately, each in its own unit. A figure without a public source does not appear."
   },
   "briefs": {
-    "editionId": "2026-11-01",
+    "editionId": "2026-12-01",
     "curatorApproved": false,
     "flow": [
       {
         "rank": "lead",
-        "headline": "October brought no new award, plant or contract",
-        "fact": "Research to 26 Oct found no new award, commissioning, purchase agreement, certificate or standard in October. Bids for SECI's second green-ammonia tender, for 54,000 tonnes a year, were due to open on 30 Oct; a late check to 31 Oct found SECI had amended the tender on 27 Oct and moved bid opening to 20 Nov. On 21 Nov, SECI's tender page gave 30 Nov. This edition instead adds five items earlier editions missed.",
-        "soWhat": "The award book changes little from month to month; the next evidence to watch is delivery, plants, factories and supply agreements against awards already made.",
+        "headline": "November brought no award, commissioning or price",
+        "fact": "Research to 7 Dec found no SIGHT award, commissioning, certificate or new price in November. SECI's tender page moved bid opening for the 54,000-tonnes-a-year ammonia tender from 30 Nov to 10 Dec. This edition adds a pilot whose implementation has begun, a cybersecurity consultation and a ministry count of offtake agreements from late October.",
+        "soWhat": "The only new sign of progress toward a working plant in November is one 4 MW pilot.",
         "refs": [
           {
             "type": "link",
@@ -27,92 +27,31 @@ window.GREEN_HYDROGEN_WATCH = {
       },
       {
         "rank": "major",
-        "headline": "Every first-round electrolyser factory is past its date",
-        "fact": "The eight Tranche I factory awards, 1,500 MW a year, were due between 9 and 28 Aug 2026. An exchange filing shows Advait commissioned a 30 MW-a-year line, which the tracker reads as part of its award. No commissioning record or extension notice was found for the rest.",
-        "soWhat": "Without commissioning records or a published extension, it is unclear how much Indian-made electrolyser supply the production awards can count on.",
+        "headline": "The ministry counts 23 offtake agreements",
+        "fact": "A 29 Oct release says 23 contracts signed since 2023 cover about 5.5 lakh (550,000) tonnes a year of green-hydrogen-equivalent supply, with over 70% earmarked for export; it puts firm and signed commitments at 555,610.",
+        "soWhat": "The count cannot be checked against its parts: the release does not list the contracts behind the total or say how ammonia and methanol tonnes were converted, and its named deals include a heads of agreement.",
         "refs": [
           {
             "type": "event",
-            "id": "evt-em-t1-scd-passed"
-          },
-          {
-            "type": "ladder",
-            "id": "electrolyser"
+            "id": "evt-mnre-offtake-tally-555kt"
           },
           {
             "type": "link",
-            "href": "awards.html#electrolyser",
-            "label": "Factory awards"
+            "href": "plants.html",
+            "label": "Agreements and orders"
           }
         ],
-        "trackId": "sight-electrolyser-awards"
+        "trackId": "commercial-orders"
       },
       {
         "rank": "major",
-        "headline": "Purchase agreements cover most of the auctioned ammonia",
-        "fact": "Purchase agreements for 670,000 of the 724,000 tonnes a year auctioned were reported by August 2026; NTPC Renewable Energy's 70,000 tonnes, signed on 30 Mar 2026, is confirmed by its own release. No supplying plant has a public record of construction.",
-        "soWhat": "The ammonia auctions were designed around fertiliser plants as buyers, so signed agreements came early: 93% of the volume (press-reported), against 0.4% of the hydrogen production awards, which carry no buyer by design. Supply now depends on plants being built.",
+        "headline": "NLC India's 4 MW Neyveli pilot is in implementation",
+        "fact": "NLC India's 20 Nov filing reports a letter of award, a signed contract and site investigations done, with implementation under way and an 18-month timeline, for a 4 MW PEM-electrolyser plant fed by 4 MW of solar.",
+        "soWhat": "It moves a public-sector pilot from a supplier's announcement to the owner's report of work begun. Ohmium and InSolare estimated up to 700 tonnes a year in May, a figure NLC India's filing does not repeat.",
         "refs": [
           {
             "type": "event",
-            "id": "evt-gapa-gasa-signed-670kt"
-          },
-          {
-            "type": "ladder",
-            "id": "ammonia"
-          },
-          {
-            "type": "link",
-            "href": "awards.html#ammonia",
-            "label": "Ammonia lots"
-          }
-        ],
-        "trackId": "ammonia-procurement"
-      },
-      {
-        "rank": "minor",
-        "headline": "The award book may be smaller than SECI's table shows",
-        "fact": "A parliamentary reply, reported by the press in August 2026, put production awards at 756,100 tonnes a year across 16 companies, against 862,000 on SECI's table.",
-        "soWhat": "If the reply is confirmed, about 106,000 tonnes a year has left the book; no document the tracker opened names which awards.",
-        "refs": [
-          {
-            "type": "event",
-            "id": "evt-mode1-book-756kt"
-          },
-          {
-            "type": "ladder",
-            "id": "mode1"
-          }
-        ],
-        "trackId": "sight-production-awards"
-      },
-      {
-        "rank": "minor",
-        "headline": "Refinery supply developers named",
-        "fact": "A Lok Sabha reply of 3 Dec 2025 names the developers for three of the four refinery projects.",
-        "soWhat": "That reply officially names suppliers for 20,000 of the scheme's 30,000 tonnes a year; the press names a developer for the rest, at Numaligarh.",
-        "refs": [
-          {
-            "type": "event",
-            "id": "evt-mode2b-developers-named"
-          },
-          {
-            "type": "link",
-            "href": "awards.html#refinery",
-            "label": "Refinery projects"
-          }
-        ],
-        "trackId": "sight-production-awards"
-      },
-      {
-        "rank": "minor",
-        "headline": "JSW's plant is the only production award with a commissioning record",
-        "fact": "JSW Energy reported in Nov 2025 a plant at Vijayanagar that supplies 3,800 tonnes a year to group company JSW Steel, and says it is part of its SIGHT award.",
-        "soWhat": "It is the only production award in this tracker with a commissioning record.",
-        "refs": [
-          {
-            "type": "event",
-            "id": "evt-jsw-vijayanagar-commissioned"
+            "id": "evt-nlc-neyveli-implementation"
           },
           {
             "type": "link",
@@ -121,6 +60,41 @@ window.GREEN_HYDROGEN_WATCH = {
           }
         ],
         "trackId": "operating-projects"
+      },
+      {
+        "rank": "minor",
+        "headline": "MNRE asks whether electrolysers need a cybersecurity standard",
+        "fact": "A 25 Nov concept note invites comments, within 30 days, on cybersecurity for electrolyser control systems. Electrolyser operators already carry the general incident-reporting duties under the IT Act; the power sector's 2026 cyber rules reach an electrolyser only when it shares a site with generation or storage of 50 MW or more.",
+        "soWhat": "Outside sites shared with 50 MW or more of generation or storage, no rule covers how electrolyser control systems are built or who can reach them; the note says such requirements remain to be defined. It does not yet propose a standard.",
+        "refs": [
+          {
+            "type": "event",
+            "id": "evt-electrolyser-cybersecurity-consultation"
+          },
+          {
+            "type": "link",
+            "href": "policy.html#standards-certification",
+            "label": "Standards"
+          }
+        ],
+        "trackId": "standards-certification"
+      },
+      {
+        "rank": "minor",
+        "headline": "Every first-round electrolyser factory is still past its date",
+        "fact": "The eight Tranche I factory awards, 1,500 MW a year, were due between 9 and 28 Aug 2026. On 7 Dec SECI's table still showed those dates. Only Advait's 30 MW-a-year line has a commissioning record.",
+        "soWhat": "If the dates have been extended, no official notice says so yet.",
+        "refs": [
+          {
+            "type": "event",
+            "id": "evt-em-t1-scd-passed"
+          },
+          {
+            "type": "ladder",
+            "id": "electrolyser"
+          }
+        ],
+        "trackId": "sight-electrolyser-awards"
       }
     ],
     "stock": [
@@ -228,7 +202,7 @@ window.GREEN_HYDROGEN_WATCH = {
       {
         "rank": "major",
         "headline": "Result of the second ammonia tender",
-        "fact": "Bids for SECI's 54,000-tonnes-a-year green-ammonia tender (Tranche I-B, formerly Tranche II) open on 30 Nov 2026, according to SECI's tender page on 21 Nov. SECI amended the tender on 27 Oct, moving the opening from 30 Oct to 20 Nov, and has since moved it again.",
+        "fact": "Bids for SECI's 54,000-tonnes-a-year green-ammonia tender (Tranche I-B, formerly Tranche II) open on 10 Dec 2026, according to SECI's tender page on 7 Dec. SECI has moved the opening three times: from 30 Oct to 20 Nov, then 30 Nov, then 10 Dec.",
         "soWhat": "A result would add the first new ammonia price since the 2025 auctions.",
         "refs": [
           {
@@ -242,7 +216,7 @@ window.GREEN_HYDROGEN_WATCH = {
           }
         ],
         "trackId": "ammonia-procurement",
-        "date": "2026-11-30"
+        "date": "2026-12-10"
       },
       {
         "rank": "minor",
@@ -265,6 +239,12 @@ window.GREEN_HYDROGEN_WATCH = {
     ]
   },
   "editions": [
+    {
+      "id": "2026-12-01",
+      "label": "Monthly flow · 1 Dec 2026",
+      "note": "Covers November 2026, with research to 7 December. Records NLC India's company-reported start of implementation on its 4 MW Neyveli pilot and MNRE's preliminary consultation on cybersecurity for electrolyser control systems. Adds a 29 October ministry release, missed last month, that counts 23 offtake agreements. SECI moved bid opening for its 54,000-tonnes/year ammonia tender again, to 10 December. No SIGHT award, ammonia price, certificate or plant commissioning cleared the evidence gate.",
+      "researchCut": "2026-12-07"
+    },
     {
       "id": "2026-11-01",
       "label": "Monthly flow · 1 Nov 2026",
@@ -458,7 +438,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "pillar": "Demand & Offtake",
       "instrument": "tender",
       "stage": "concluded",
-      "stageNote": "724,000 tonnes/year auctioned across 13 fertiliser sites; agreements signed from 30 March 2026 cover 670,000 (press-reported total). SECI's separate 54,000-tonnes/year Mode 2A Tranche I-B tender (formerly Tranche II) was still open on 21 November: SECI's tender page gave 25 November for online bid submission and 30 November 2026 for bid opening.",
+      "stageNote": "724,000 tonnes/year auctioned across 13 fertiliser sites; agreements signed from 30 March 2026 cover 670,000 (press-reported total; a 29 October ministry release gives the same figure). SECI's separate 54,000-tonnes/year Mode 2A Tranche I-B tender (formerly Tranche II) was still open on 7 December: its tender page gave 7 December for online bid submission and 10 December 2026 for bid opening.",
       "summary": "These auctions give contract-by-contract public prices for a green-hydrogen product, the only such series in this tracker. The prices compare within this programme; they do not set a price for hydrogen itself.",
       "parameters": [
         {
@@ -510,7 +490,8 @@ window.GREEN_HYDROGEN_WATCH = {
       "sourceIds": [
         "S01",
         "S28",
-        "S47"
+        "S47",
+        "S50"
       ]
     },
     {
@@ -519,8 +500,8 @@ window.GREEN_HYDROGEN_WATCH = {
       "pillar": "Standards & Certification",
       "instrument": "standard",
       "stage": "operational",
-      "stageNote": "Hydrogen and ammonia emissions thresholds are notified; the hydrogen certification portal launched in June 2026.",
-      "summary": "The thresholds and the certification portal are in place. No certificate has been reported yet; the first ones will show how much certified output exists.",
+      "stageNote": "Hydrogen and ammonia emissions thresholds are notified; the hydrogen certification portal launched in June 2026. MNRE opened a preliminary consultation on cybersecurity for electrolyser control systems in November 2026.",
+      "summary": "The thresholds and the certification portal are in place. No certificate has been reported yet. MNRE's November concept note asks whether electrolyser control systems need their own cybersecurity standard.",
       "parameters": [
         {
           "label": "Green hydrogen threshold",
@@ -554,7 +535,8 @@ window.GREEN_HYDROGEN_WATCH = {
         "S04",
         "S05",
         "S06",
-        "S07"
+        "S07",
+        "S48"
       ]
     },
     {
@@ -563,7 +545,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "pillar": "Supply & Infrastructure",
       "instrument": "tracking",
       "stage": "operational",
-      "stageNote": "Six operating plants are tracked, one of them (JSW Vijayanagar) built under a SIGHT award. A press report, which names no source, puts capacity commissioned under the Mission at about 8,000 tonnes/year.",
+      "stageNote": "Six operating plants are tracked, one of them (JSW Vijayanagar) built under a SIGHT award. NLC India reports implementation under way for a 4 MW pilot at Neyveli. A press report, which names no source, puts capacity commissioned under the Mission at about 8,000 tonnes/year.",
       "summary": "Apart from JSW’s 3,800 tonnes/year, the plants with a public record are pilots of a few megawatts. None is near the scale of the awards.",
       "parameters": [
         {
@@ -629,7 +611,8 @@ window.GREEN_HYDROGEN_WATCH = {
         "S10",
         "S11",
         "S12",
-        "S27"
+        "S27",
+        "S49"
       ]
     },
     {
@@ -673,6 +656,14 @@ window.GREEN_HYDROGEN_WATCH = {
           "sourceIds": [
             "S20"
           ]
+        },
+        {
+          "label": "Offtake agreements, ministry count",
+          "value": "23 contracts · about 5.5 lakh t/yr H₂-equivalent (555,610 firm and signed) · to Oct 2026 · over 70% export · not itemised",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "S50"
+          ]
         }
       ],
       "authorities": [],
@@ -683,7 +674,8 @@ window.GREEN_HYDROGEN_WATCH = {
         "S19",
         "S20",
         "S29",
-        "S30"
+        "S30",
+        "S50"
       ]
     },
     {
@@ -751,11 +743,48 @@ window.GREEN_HYDROGEN_WATCH = {
   ],
   "events": [
     {
+      "id": "evt-electrolyser-cybersecurity-consultation",
+      "trackId": "standards-certification",
+      "date": "2026-11-25",
+      "title": "MNRE opens preliminary consultation on electrolyser control-system cybersecurity",
+      "detail": "MNRE's Green Hydrogen Division circulated a concept note on cybersecurity for the control and communication systems (SCADA and industrial control) of electrolysers, and asked for comments within 30 days. The covering memorandum says no cybersecurity framework applies to electrolysers, or to the systems integral to their operation, as a category of equipment. The note says electrolyser operators carry the general obligations under the IT Act and CERT-In's 2022 directions, such as reporting incidents, and come under the power sector's 2026 cyber-security regulations only when they share a site with generation or storage of 50 MW or more.",
+      "significance": "A preliminary consultation on whether a standard is needed. It sets no standard, rule or compliance date.",
+      "sourceIds": [
+        "S48"
+      ],
+      "editionId": "2026-12-01"
+    },
+    {
+      "id": "evt-nlc-neyveli-implementation",
+      "trackId": "operating-projects",
+      "date": "2026-11-20",
+      "title": "NLC India reports implementation under way for its 4 MW Neyveli pilot",
+      "detail": "An investor presentation NLC India filed with the stock exchanges says its 4 MW green-hydrogen project at Neyveli has a letter of award, a signed contract and an owner's engineering consultant, and that the kick-off meeting and geotechnical investigations are complete, with implementation under way. It describes a 4 MW PEM-electrolyser plant fed by 4 MW of solar, with an 18-month timeline and a 25-year plant life.",
+      "significance": "Company-reported progress. The filing gives the 18-month timeline without a start date, and no hydrogen output, buyer or contractor.",
+      "sourceIds": [
+        "S49"
+      ],
+      "editionId": "2026-12-01"
+    },
+    {
+      "id": "evt-mnre-offtake-tally-555kt",
+      "trackId": "commercial-orders",
+      "date": "2026-10-29",
+      "title": "MNRE counts 23 green-hydrogen offtake agreements",
+      "detail": "A ministry release says Indian companies have signed 23 offtake contracts since 2023, covering about 5.5 lakh (550,000) tonnes a year of green-hydrogen-equivalent supply, and puts firm and signed commitments at 555,610 tonnes a year. It says over 70% are earmarked for export; 18 contracts, for over 400,000 tonnes a year, were signed in 2026. It names deals by ACME, Reliance, AM Green and others, and a joint company formed by L&T and ITOCHU to supply ammonia. It also lists the SIGHT agreements for 670,000 tonnes a year of ammonia and the SIGHT awards for 30,000 tonnes a year of refinery hydrogen.",
+      "significance": "The release does not list the 23 contracts or say how ammonia and methanol tonnes were converted to hydrogen. Its named deals include a heads of agreement and one offtake still 'in the process', and it gives ACME's ammonia deal with IHI as 488,000 tonnes a year, against 405,000 in the July release this tracker cites. Recorded as the ministry's tally; the ledger keeps only deals with their own sources.",
+      "sourceIds": [
+        "S50",
+        "S22"
+      ],
+      "editionId": "2026-12-01"
+    },
+    {
       "id": "evt-seci-mode2a-tranche1b-amendment",
       "trackId": "ammonia-procurement",
       "date": "2026-10-27",
       "title": "SECI amends the 54,000-tonnes/year ammonia procurement",
-      "detail": "SECI's Amendment-01 renames the 54,000-MTPA procurement from Mode 2A Tranche II to Mode 2A Tranche I-B. It revises the assumed production and supply start date from 20 June 2028 to 20 October 2028. After the amendment, SECI's tender page gave 17 November for online bid submission and 20 November 2026 for bid opening. On 21 November it gave 25 November and 30 November.",
+      "detail": "SECI's Amendment-01 renames the 54,000-MTPA procurement from Mode 2A Tranche II to Mode 2A Tranche I-B. It revises the assumed production and supply start date from 20 June 2028 to 20 October 2028. After the amendment, SECI's tender page gave 17 November for online bid submission and 20 November 2026 for bid opening. On 21 November it gave 25 November and 30 November. By 7 December it gave 7 December for online bids and 10 December for opening.",
       "significance": "This is an amended open tender, not a bid result, award, discovered tariff, purchase agreement, construction start or certification outcome.",
       "sourceIds": [
         "S47",
@@ -982,12 +1011,36 @@ window.GREEN_HYDROGEN_WATCH = {
   ],
   "watch": [
     {
+      "id": "watch-ammonia-mode2a-tranche2-result",
+      "trackId": "ammonia-procurement",
+      "condition": "SECI publishes a Mode 2A Tranche I-B (formerly Tranche II) award, selected producer, contracted quantity, Green Ammonia Purchase Agreement or tariff",
+      "register": "SECI tender record SECI000282 and tender-result notices",
+      "nextCheck": "2026-12-11",
+      "why": "SECI amended and retitled the 54,000-MTPA tender on 27 October and has moved bid opening three times: to 20 November, to 30 November and, on its tender page by 7 December, to 10 December. Until SECI publishes a result, there is no price, award or contract to record.",
+      "sourceIds": [
+        "S28",
+        "S47"
+      ]
+    },
+    {
+      "id": "watch-mode1-book-reconcile",
+      "trackId": "sight-production-awards",
+      "condition": "An official list shows which awards make up 756,100 t/year, or a cancellation/surrender notice appears",
+      "register": "SECI NGHM page; NGHM SIGHT portal; Parliament replies (winter session, December 2026)",
+      "nextCheck": "2026-12-22",
+      "why": "The itemised list still shows SECI’s 19 awards for 862,000 tonnes/year. If the smaller total holds, some of those awards are no longer live.",
+      "sourceIds": [
+        "S01",
+        "S33"
+      ]
+    },
+    {
       "id": "watch-em-t1-scd",
       "trackId": "sight-electrolyser-awards",
       "condition": "SECI or MNRE publishes commissioning records, revised dates or extensions for the eight Tranche I factories, all past their August 2026 dates",
       "register": "SECI NGHM award table; company commissioning releases",
-      "nextCheck": "2026-12-01",
-      "why": "1,500 MW/year was due by 28 August 2026; 30 MW/year of commissioning is documented and no extension notice has been found.",
+      "nextCheck": "2027-01-01",
+      "why": "1,500 MW/year was due by 28 August 2026; 30 MW/year of commissioning is documented. On 7 December SECI's award table still gave the August 2026 dates, and no MNRE or SECI extension notice had been found.",
       "sourceIds": [
         "S01",
         "S35",
@@ -999,7 +1052,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "trackId": "standards-certification",
       "condition": "The portal begins reporting certificates, certified volumes or registered producers",
       "register": "MNRE certification portal and scheme notices",
-      "nextCheck": "2026-12-01",
+      "nextCheck": "2027-01-01",
       "why": "Certificates would give the first count of certified green hydrogen produced in India.",
       "sourceIds": [
         "S05",
@@ -1011,7 +1064,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "trackId": "commercial-orders",
       "condition": "IndianOil or L&T reports construction and commissioning milestones at Panipat",
       "register": "IndianOil disclosures; L&T project releases",
-      "nextCheck": "2026-12-01",
+      "nextCheck": "2027-01-01",
       "why": "A refinery supply contract of 10,000 tonnes/year for 25 years, due in December 2027. Construction milestones would move it from signed buyer to being built.",
       "sourceIds": [
         "S13",
@@ -1024,7 +1077,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "trackId": "commercial-orders",
       "condition": "AM Green confirms mechanical completion, commissioning or first production",
       "register": "AM Green and John Cockerill project disclosures",
-      "nextCheck": "2026-12-01",
+      "nextCheck": "2027-01-01",
       "why": "AM Green has ordered 1.3 GW of electrolysers and says it has taken its investment decision. Neither is production; a commissioning statement would be.",
       "sourceIds": [
         "S18"
@@ -1035,7 +1088,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "trackId": "ammonia-procurement",
       "condition": "An official, contract-specific hydrogen price table becomes public",
       "register": "SECI, MNRE and refinery procurement awards",
-      "nextCheck": "2026-12-01",
+      "nextCheck": "2027-01-01",
       "why": "Ammonia has published auction prices. Hydrogen has only press-reported refinery prices, which are not enough for a price series.",
       "sourceIds": [
         "S01",
@@ -1047,22 +1100,10 @@ window.GREEN_HYDROGEN_WATCH = {
       "trackId": "foreign-participation",
       "condition": "BHEL or Hystar discloses the Indian manufacturing site, capacity, contractual technology scope, order book, construction or commissioning milestone",
       "register": "BHEL and Hystar official releases; BHEL investor and tender disclosures",
-      "nextCheck": "2026-12-01",
+      "nextCheck": "2027-01-01",
       "why": "The August agreement describes manufacturing in phases but names no plant, capacity, date or firm order.",
       "sourceIds": [
         "S24"
-      ]
-    },
-    {
-      "id": "watch-ammonia-mode2a-tranche2-result",
-      "trackId": "ammonia-procurement",
-      "condition": "SECI publishes a Mode 2A Tranche I-B (formerly Tranche II) award, selected producer, contracted quantity, Green Ammonia Purchase Agreement or tariff",
-      "register": "SECI tender record SECI000282 and tender-result notices",
-      "nextCheck": "2026-12-01",
-      "why": "SECI amended and retitled the 54,000-MTPA tender on 27 October and has since moved bid opening again: its tender page now gives 30 November. Until SECI publishes a result, there is no price, award or contract to record.",
-      "sourceIds": [
-        "S28",
-        "S47"
       ]
     },
     {
@@ -1070,7 +1111,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "trackId": "ammonia-procurement",
       "condition": "SECI or MNRE states which Tranche I ammonia lots have no purchase agreement",
       "register": "SECI tender SECI000282; PIB/Parliament replies",
-      "nextCheck": "2026-12-01",
+      "nextCheck": "2027-01-01",
       "why": "724,000 tonnes/year auctioned less 670,000 under agreement leaves 54,000, the same volume as the Tranche II tender. That link is our inference until an official document states it.",
       "sourceIds": [
         "S33",
@@ -1078,15 +1119,25 @@ window.GREEN_HYDROGEN_WATCH = {
       ]
     },
     {
-      "id": "watch-mode1-book-reconcile",
-      "trackId": "sight-production-awards",
-      "condition": "An official list shows which awards make up 756,100 t/year, or a cancellation/surrender notice appears",
-      "register": "SECI NGHM page; NGHM SIGHT portal; Parliament replies (winter session)",
-      "nextCheck": "2026-12-01",
-      "why": "The itemised list still shows SECI’s 19 awards for 862,000 tonnes/year. If the smaller total holds, some of those awards are no longer live.",
+      "id": "watch-electrolyser-cybersecurity-consultation",
+      "trackId": "standards-certification",
+      "condition": "MNRE publishes an outcome, draft rule, standard, implementation guidance or final framework for electrolyser control-system cybersecurity",
+      "register": "MNRE Green Hydrogen Division notices and the NGHM portal",
+      "nextCheck": "2027-01-05",
+      "why": "Comments on the 25 November concept note close 30 days after issue. A later draft or standard would show whether electrolyser systems face new requirements.",
       "sourceIds": [
-        "S01",
-        "S33"
+        "S48"
+      ]
+    },
+    {
+      "id": "watch-nlc-neyveli-commissioning",
+      "trackId": "operating-projects",
+      "condition": "NLC India reports commissioning, hydrogen output, a buyer or an operating date for the 4 MW Neyveli pilot",
+      "register": "NLC India exchange filings and company disclosures",
+      "nextCheck": "2027-02-15",
+      "why": "NLC India reports implementation under way with an 18-month timeline, but gives no start date, commissioning date or output.",
+      "sourceIds": [
+        "S49"
       ]
     },
     {
@@ -1105,13 +1156,40 @@ window.GREEN_HYDROGEN_WATCH = {
   ],
   "sources": [
     {
+      "id": "S48",
+      "title": "Cybersecurity of control and communication systems in Electrolysers: preliminary stakeholder consultation",
+      "publisher": "Ministry of New and Renewable Energy",
+      "date": "2026-11-25",
+      "url": "https://mnre.gov.in/static/uploads/2026/11/19ac00fbb5a3a16566dd9abdcfeb3d67.pdf",
+      "class": "primary-official",
+      "num": 1
+    },
+    {
+      "id": "S49",
+      "title": "H1 FY27 Corporate Presentation (Regulation 30 disclosure)",
+      "publisher": "NLC India Limited (NSE filing)",
+      "date": "2026-11-20",
+      "url": "https://nsearchives.nseindia.com/corporate/NLCINDIA_20112026152448_Investors_Call_Presentation.pdf",
+      "class": "primary-official",
+      "num": 2
+    },
+    {
+      "id": "S50",
+      "title": "India Leads Globally with Green Hydrogen Offtake Commitments Exceeding 5.5 Lakh MTPA Till October 2026",
+      "publisher": "Press Information Bureau / MNRE",
+      "date": "2026-10-29",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2329940",
+      "class": "primary-official",
+      "num": 3
+    },
+    {
       "id": "S47",
       "title": "Amendment-01 to RfS for 54,000 MTPA green ammonia under SIGHT Mode 2A",
       "publisher": "Solar Energy Corporation of India",
       "date": "2026-10-27",
       "url": "https://www.seci.co.in/uploads/tenders/Amendment-01.pdf",
       "class": "primary-official",
-      "num": 1
+      "num": 4
     },
     {
       "id": "S30",
@@ -1120,7 +1198,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2026-09-30",
       "url": "https://www.businesswire.com/news/home/20260930707955/en/AM-Green-Named-Winner-of-Asian-Lot-in-H2Global-Auction-Funded-by-German-Government",
       "class": "primary-official",
-      "num": 2
+      "num": 5
     },
     {
       "id": "S28",
@@ -1129,7 +1207,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2026-09-24",
       "url": "https://www.seci.co.in/tender-details/Ymp1",
       "class": "primary-official",
-      "num": 3
+      "num": 6
     },
     {
       "id": "S27",
@@ -1138,7 +1216,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2026-09-24",
       "url": "https://www.marutisuzuki.com/corporate/media/press-releases/2026/september/maruti-suzuki-commissions-its-first-green-hydrogen-plant-at-its-manesar-facility-in-haryana",
       "class": "primary-official",
-      "num": 4
+      "num": 7
     },
     {
       "id": "S29",
@@ -1147,7 +1225,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2026-09-09",
       "url": "https://www.adb.org/projects/58517-001/main",
       "class": "primary-official",
-      "num": 5
+      "num": 8
     },
     {
       "id": "S24",
@@ -1156,7 +1234,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2026-08-13",
       "url": "https://www.bhel.com/bhel-enters-strategic-tie-hystar-norway-pem-electrolyser-systems",
       "class": "primary-official",
-      "num": 6
+      "num": 9
     },
     {
       "id": "S33",
@@ -1165,7 +1243,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2026-08-12",
       "url": "https://www.business-standard.com/industry/news/govt-spends-292-crore-under-national-green-hydrogen-mission-so-far-mnre-126081201853_1.html",
       "class": "secondary-press",
-      "num": 7
+      "num": 10
     },
     {
       "id": "S25",
@@ -1174,7 +1252,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2026-08-11",
       "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297571&lang=1&reg=3",
       "class": "primary-official",
-      "num": 8
+      "num": 11
     },
     {
       "id": "S26",
@@ -1183,7 +1261,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2026-08-03",
       "url": "https://seci.co.in/tender-details/YmRx",
       "class": "primary-official",
-      "num": 9
+      "num": 12
     },
     {
       "id": "S01",
@@ -1192,7 +1270,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2026-07-20",
       "url": "https://www.seci.co.in/nghm",
       "class": "primary-official",
-      "num": 10
+      "num": 13
     },
     {
       "id": "S22",
@@ -1201,7 +1279,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2026-07-02",
       "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2280506&lang=1&reg=48",
       "class": "primary-official",
-      "num": 11
+      "num": 14
     },
     {
       "id": "S39",
@@ -1210,7 +1288,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2026-06-30",
       "url": "https://www.ril.com/ar2025-26/making-significant-strides-towards-a-net-carbon-zero-future.html",
       "class": "primary-official",
-      "num": 12
+      "num": 15
     },
     {
       "id": "S06",
@@ -1219,7 +1297,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2026-06-17",
       "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2274212&lang=1&reg=3",
       "class": "primary-official",
-      "num": 13
+      "num": 16
     },
     {
       "id": "S21",
@@ -1228,7 +1306,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2026-05-28",
       "url": "https://www.ohmium.com/press-release/ohmium-and-insolare-collaborate-to-deliver-a-multi-application-green-hydrogen-project-for-nlc-india-limited",
       "class": "primary-official",
-      "num": 14
+      "num": 17
     },
     {
       "id": "S41",
@@ -1237,7 +1315,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2026-04-13",
       "url": "https://www.worldfertilizer.com/environment/13042026/insolare-energy-and-scc-infrastructure-sign-green-ammonia-purchase-agreements/",
       "class": "secondary-press",
-      "num": 15
+      "num": 18
     },
     {
       "id": "S44",
@@ -1246,7 +1324,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2026-04-06",
       "url": "https://www.pv-magazine-india.com/2026/04/06/jakson-green-consortium-signs-85000-tpa-green-ammonia-purchase-agreement-with-seci/",
       "class": "secondary-press",
-      "num": 16
+      "num": 19
     },
     {
       "id": "S42",
@@ -1255,7 +1333,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2026-04-01",
       "url": "https://www.pv-magazine-india.com/2026/04/01/truere-oriana-power-signs-inr-3135-crore-green-ammonia-offtake-agreement-with-seci",
       "class": "secondary-press",
-      "num": 17
+      "num": 20
     },
     {
       "id": "S43",
@@ -1264,7 +1342,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2026-03-31",
       "url": "https://www.pv-magazine-india.com/2026/03/31/acme-group-signs-long-term-offtake-agreement-with-seci-for-370000-tpa-green-ammonia-capacity",
       "class": "secondary-press",
-      "num": 18
+      "num": 21
     },
     {
       "id": "S32",
@@ -1273,7 +1351,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2026-03-31",
       "url": "https://ngel.in/public/media_library/1/e43d09aedf.pdf",
       "class": "primary-official",
-      "num": 19
+      "num": 22
     },
     {
       "id": "S45",
@@ -1282,7 +1360,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2026-03-26",
       "url": "https://www.energetica-india.net/news/india-commissions-8000-tpa-green-hydrogen-capacity-till-feb-2026-aims-for-5-mmt-by-2030",
       "class": "secondary-press",
-      "num": 20
+      "num": 23
     },
     {
       "id": "S08",
@@ -1291,7 +1369,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2026-03-24",
       "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2244663&lang=1&reg=3",
       "class": "primary-official",
-      "num": 21
+      "num": 24
     },
     {
       "id": "S35",
@@ -1300,7 +1378,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2026-03-13",
       "url": "https://nsearchives.nseindia.com/corporate/ADVAITENERGY_13032026170409_SEintimations.pdf",
       "class": "primary-official",
-      "num": 22
+      "num": 25
     },
     {
       "id": "S07",
@@ -1309,7 +1387,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2026-02-27",
       "url": "https://mnre.gov.in/en/notice/green-ammonia-standard-for-india/",
       "class": "primary-official",
-      "num": 23
+      "num": 26
     },
     {
       "id": "S46",
@@ -1318,7 +1396,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2026-02-17",
       "url": "https://mercomindia.com/neuen-green-wins-10000-mtpa-green-hydrogen-project-at-numaligarh-refinery",
       "class": "secondary-press",
-      "num": 24
+      "num": 27
     },
     {
       "id": "S31",
@@ -1327,7 +1405,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2025-12-03",
       "url": "https://sansad.in/getFile/loksabhaquestions/annex/186/AU669_KMk7i8.pdf?source=pqals",
       "class": "primary-official",
-      "num": 25
+      "num": 28
     },
     {
       "id": "S34",
@@ -1336,7 +1414,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2025-11-11",
       "url": "https://www.jswenergy.in/newsroom/press-release/commissioning-of-green-hydrogen-plant",
       "class": "primary-official",
-      "num": 26
+      "num": 29
     },
     {
       "id": "S14",
@@ -1345,7 +1423,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2025-08-18",
       "url": "https://www.iocl.com/uploads/ConcallTranscriptQ1FY25-26.pdf",
       "class": "primary-official",
-      "num": 27
+      "num": 30
     },
     {
       "id": "S40",
@@ -1354,7 +1432,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2025-07-21",
       "url": "https://www.larsentoubro.com/pressreleases/2025-07-21-lt-energy-greentech-to-establish-india-s-largest-green-hydrogen-plant/",
       "class": "primary-official",
-      "num": 28
+      "num": 31
     },
     {
       "id": "S38",
@@ -1363,7 +1441,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2025-07-08",
       "url": "https://mfn.se/all/a/mcphy-energy-s-a/mcphy-energy-john-cockerill-hydrogen-appointed-as-the-buyer-of-the-majority-of-mcphys-activities-including-the-belfort-gigafactory-judicial-reorganization-proceedings-converted-into-judicial-liquidation-trading-suspension-51ab7cd4",
       "class": "primary-official",
-      "num": 29
+      "num": 32
     },
     {
       "id": "S11",
@@ -1372,7 +1450,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2025-06-23",
       "url": "https://www.adani.com/newsroom/media-releases/adani-commissions-indias-first-off-grid-green-hydrogen-pilot-plant-of-5-mw-capacity",
       "class": "primary-official",
-      "num": 30
+      "num": 33
     },
     {
       "id": "S10",
@@ -1381,7 +1459,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2025-06-19",
       "url": "https://ntpc.co.in/media/press-releases/ntpc-hands-over-five-hydrogen-fuel-cell-buses-leh-administration",
       "class": "primary-official",
-      "num": 31
+      "num": 34
     },
     {
       "id": "S13",
@@ -1390,7 +1468,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2025-05-30",
       "url": "https://iocl.com/NewsDetails/59411",
       "class": "primary-official",
-      "num": 32
+      "num": 35
     },
     {
       "id": "S05",
@@ -1399,7 +1477,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2025-04-29",
       "url": "https://mnre.gov.in/en/notice/green-hydrogen-certification-scheme-of-india/",
       "class": "primary-official",
-      "num": 33
+      "num": 36
     },
     {
       "id": "S37",
@@ -1408,7 +1486,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2025-01-08",
       "url": "https://www.pmindia.gov.in/en/news_updates/pm-lays-foundation-stone-inaugurates-development-works-worth-over-rs-2-lakh-crore-in-visakhapatnam-andhra-pradesh/",
       "class": "primary-official",
-      "num": 34
+      "num": 37
     },
     {
       "id": "S15",
@@ -1417,7 +1495,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2025-01-07",
       "url": "https://ntpc.co.in/media/press-releases/pm-lay-foundation-stone-ntpc-green-energy-limited-green-hydrogen-hub-project",
       "class": "primary-official",
-      "num": 35
+      "num": 38
     },
     {
       "id": "S18",
@@ -1426,7 +1504,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2024-10-30",
       "url": "https://johncockerill.com/en/press-and-news/news/am-green-entrusts-john-cockerill-with-indias-largest-electrolyzer-order-for-its-green-ammonia-complex-one-of-the-worlds-largest/",
       "class": "primary-official",
-      "num": 36
+      "num": 39
     },
     {
       "id": "S03",
@@ -1435,7 +1513,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2024-07-30",
       "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/jul/doc2024730360201.pdf",
       "class": "primary-official",
-      "num": 37
+      "num": 40
     },
     {
       "id": "S16",
@@ -1444,7 +1522,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2024-07-19",
       "url": "https://www.ohmium.com/press-release/ohmium-launches-newest-pem-electrolyzer-gigafactory",
       "class": "primary-official",
-      "num": 38
+      "num": 41
     },
     {
       "id": "S09",
@@ -1453,7 +1531,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2024-05-24",
       "url": "https://www.gailonline.com/PressRelease24052024.html",
       "class": "primary-official",
-      "num": 39
+      "num": 42
     },
     {
       "id": "S20",
@@ -1462,7 +1540,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2024-05-21",
       "url": "https://nelhydrogen.com/press-release/nel-asa-has-signed-a-licensing-agreement-with-reliance/",
       "class": "primary-official",
-      "num": 40
+      "num": 43
     },
     {
       "id": "S04",
@@ -1471,7 +1549,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2023-08-19",
       "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1950421&lang=2&reg=48",
       "class": "primary-official",
-      "num": 41
+      "num": 44
     },
     {
       "id": "S17",
@@ -1480,7 +1558,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2023-03-22",
       "url": "https://www.larsentoubro.com/pressreleases/2023/2023-03-22-lt-signs-agreement-with-mcphy-for-electrolyzer-manufacturing",
       "class": "primary-official",
-      "num": 42
+      "num": 45
     },
     {
       "id": "S19",
@@ -1489,7 +1567,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2023-02-02",
       "url": "https://johncockerill.com/en/press-and-news/news/john-cockerill-records-indias-largest-140mw-electrolysers-order-from-greenko-for-the-first-indian-green-ammonia-plant/",
       "class": "primary-official",
-      "num": 43
+      "num": 46
     },
     {
       "id": "S02",
@@ -1498,7 +1576,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2023-01-04",
       "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1888545&lang=2&reg=48",
       "class": "primary-official",
-      "num": 44
+      "num": 47
     },
     {
       "id": "S12",
@@ -1507,7 +1585,7 @@ window.GREEN_HYDROGEN_WATCH = {
       "date": "2022-08-20",
       "url": "https://www.larsentoubro.com/pressreleases/2022/2022-08-20-lt-commissions-green-hydrogen-plant-at-its-manufacturing-complex-in-hazira",
       "class": "primary-official",
-      "num": 45
+      "num": 48
     }
   ],
   "market": {
@@ -2658,9 +2736,10 @@ window.GREEN_HYDROGEN_WATCH = {
         "evidence": [],
         "notes": [
           {
-            "text": "No award, construction or commissioning record has been found for this project.",
+            "text": "NLC India's November 2026 filing reports a letter of award, a signed contract and implementation under way for a 4 MW pilot at Neyveli; it does not name the contractor. No commissioning record has been found.",
             "sourceIds": [
-              "S21"
+              "S21",
+              "S49"
             ],
             "correction": false
           }
@@ -2713,6 +2792,30 @@ window.GREEN_HYDROGEN_WATCH = {
         "id": "assets-9",
         "evidence": [],
         "notes": []
+      },
+      {
+        "company": "NLC India",
+        "activity": "Solar-input green-hydrogen pilot",
+        "stage": "Construction signal",
+        "location": "Neyveli, Tamil Nadu",
+        "scale": "4 MW solar input · 4 MW PEM electrolyser",
+        "date": "2026-11-20",
+        "note": "Company-reported implementation. NLC India says the letter of award, contract, owner's engineering consultant, kick-off meeting and geotechnical investigations are done, and gives an 18-month timeline with no start date. No output or buyer is disclosed.",
+        "sourceIds": [
+          "S49"
+        ],
+        "id": "assets-10",
+        "evidence": [],
+        "notes": [
+          {
+            "text": "The Ohmium + InSolare row in this list describes the same 4 MW Neyveli project, from the supplier's May 2026 announcement.",
+            "sourceIds": [
+              "S49",
+              "S21"
+            ],
+            "correction": false
+          }
+        ]
       }
     ],
     "commercialMoves": [
@@ -2807,13 +2910,25 @@ window.GREEN_HYDROGEN_WATCH = {
         "subject": "Neyveli multi-use hydrogen",
         "scale": "4 MW · up to 700 t/year estimate",
         "date": "2026-05-28",
-        "note": "Company announcement; delivery milestones remain to be verified.",
+        "note": "Company announcement. NLC India's own filing later reports the project in implementation.",
         "sourceIds": [
           "S21"
         ],
         "id": "commercialMoves-6",
         "evidence": [],
-        "notes": []
+        "notes": [
+          {
+            "text": "NLC India's November 2026 filing reports a letter of award, a signed contract and implementation under way for a 4 MW pilot at Neyveli; it does not name the contractor.",
+            "sourceIds": [
+              "S21",
+              "S49"
+            ],
+            "correction": false
+          }
+        ],
+        "original": {
+          "note": "Company announcement; delivery milestones remain to be verified."
+        }
       },
       {
         "company": "BHEL",
@@ -3230,18 +3345,18 @@ window.GREEN_HYDROGEN_WATCH = {
     ]
   },
   "derived": {
-    "generatedAt": "2026-11-21T12:19:40Z",
-    "latestEditionId": "2026-11-01",
-    "asOf": "2026-11-01",
+    "generatedAt": "2026-12-07T04:03:35Z",
+    "latestEditionId": "2026-12-01",
+    "asOf": "2026-12-01",
     "counts": {
       "tracks": 8,
-      "events": 18,
-      "watch": 10,
-      "sources": 45,
+      "events": 21,
+      "watch": 12,
+      "sources": 48,
       "productionAwards": 19,
       "electrolyserAwards": 21,
       "ammoniaAuctions": 13,
-      "assets": 9,
+      "assets": 10,
       "commercialMoves": 11,
       "refineryAwards": 4
     }
